@@ -80,7 +80,7 @@ I don't just use frameworks — I build under them to understand every layer. Cu
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :---: |
-| 🤗 [Hugging Face Hub](https://github.com/huggingface/huggingface_hub) | Clarified how the Python API’s `upload_folder()` applies `.gitignore` rules at the repository root and in subfolders. | [#5597](https://github.com/huggingface/huggingface_hub/pull/5597) |
+| 🤗 [huggingface](https://github.com/huggingface/huggingface_hub) | Clarified how the Python API’s `upload_folder()` applies `.gitignore` rules at the repository root and in subfolders. | [#5597](https://github.com/huggingface/huggingface_hub/pull/5597) |
 
 ---
 
