@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" width="640" height="236" font-family="Arial, sans-serif">
+<defs><radialGradient id="h"><stop stop-color="#ffad73" stop-opacity=".14"/><stop offset="1" stop-color="#ffad73" stop-opacity="0"/></radialGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffad73" opacity=".21"/></pattern></defs>
+<rect width="100%" height="100%" rx="16" fill="#0c1114"/><circle cx="499.20000000000005" cy="115.64" r="224.2" fill="url(#h)"/><path d="M320 0H640V236H320Z" fill="url(#dots)"/>
+<text x="30" y="48" fill="#ffad73" font-size="18" font-family="monospace" letter-spacing="1">03  /  VISION + NLP</text>
+<text x="28" y="142" fill="#f4f6ee" font-size="44" font-weight="bold" letter-spacing="-1.6">Disaster VQA</text>
+<path d="M32 188H103M92 177L103 188L92 199" stroke="#ffad73" stroke-width="3" fill="none" opacity="1"/>
+<g transform="translate(490 119)"><path d="M-122 25l48 -44 29 24 51 -68 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 30l48 -44 29 24 51 -66 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 35l48 -44 29 24 51 -64 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 40l48 -44 29 24 51 -62 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 45l48 -44 29 24 51 -60 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 50l48 -44 29 24 51 -58 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 55l48 -44 29 24 51 -56 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 60l48 -44 29 24 51 -54 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 65l48 -44 29 24 51 -52 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 70l48 -44 29 24 51 -50 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 75l48 -44 29 24 51 -48 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 80l48 -44 29 24 51 -46 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-122 85l48 -44 29 24 51 -44 46 58 22 -22 44 44" stroke="#ffad73" stroke-width="1.6" fill="none" opacity="1"/>
+<path d="M-92 -40v-40h40M50 -80h40v40M-92 47V83h40M50 83h40V47" stroke="#ffad73" stroke-width="3" fill="none" opacity="1"/>
+<circle cx="53" cy="-47" r="15" fill="#ffad73"/></g></svg>
