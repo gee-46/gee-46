@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="142" viewBox="0 0 1080 142">
+<defs><linearGradient id="s"><stop stop-color="#5de5ff"/><stop offset=".5" stop-color="#c3a3ff"/><stop offset="1" stop-color="#ff789f"/></linearGradient><pattern id="g" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#42516a"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="142" rx="12" fill="#0b111a"/>
+<rect x="0" y="0" width="1080" height="4" rx="0" fill="url(#s)"/>
+<text x="540" y="42" font-family="monospace" font-size="16" font-weight="400" fill="#b0bdcb" text-anchor="middle">// END OF TRANSMISSION //</text>
+<text x="540" y="85" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#f5f7ff" text-anchor="middle">From farm data to disaster photos, I build AI for the field.</text>
+<text x="540" y="121" font-family="monospace" font-size="17" font-weight="400" fill="#c6ff68" text-anchor="middle">gee-46@github  ~  $ exit</text>
+</svg>

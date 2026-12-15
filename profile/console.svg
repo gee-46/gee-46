@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="372" viewBox="0 0 1080 372">
+<defs><linearGradient id="s"><stop stop-color="#5de5ff"/><stop offset=".5" stop-color="#c3a3ff"/><stop offset="1" stop-color="#ff789f"/></linearGradient><pattern id="g" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#42516a"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="372" rx="16" fill="#0b111a"/>
+<rect x="735" y="69" width="315" height="263" rx="0" fill="url(#g)"/>
+<circle cx="39" cy="27" r="6" fill="#ff789f"/><circle cx="62" cy="27" r="6" fill="#5de5ff"/><circle cx="85" cy="27" r="6" fill="#c6ff68"/><text x="540" y="34" font-family="monospace" font-size="17" font-weight="400" fill="#b0bdcb" text-anchor="middle">gee-46  /  profile.sh</text>
+<path d="M0 54H1080" fill="none" stroke="#27354a" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="91" font-family="monospace" font-size="20" font-weight="400" fill="#ff789f" text-anchor="start">$</text>
+<text x="63" y="91" font-family="monospace" font-size="20" font-weight="400" fill="#5de5ff" text-anchor="start">whoami</text>
+<text x="63" y="121" font-family="monospace" font-size="21" font-weight="400" fill="#f5f7ff" text-anchor="start">Gautam N Chipkar  /  AI Engineer</text>
+<text x="36" y="164" font-family="monospace" font-size="20" font-weight="400" fill="#ff789f" text-anchor="start">$</text>
+<text x="63" y="164" font-family="monospace" font-size="20" font-weight="400" fill="#5de5ff" text-anchor="start">current_mission</text>
+<text x="63" y="194" font-family="monospace" font-size="21" font-weight="400" fill="#f5f7ff" text-anchor="start">Building AI tools for precision agriculture.</text>
+<text x="36" y="237" font-family="monospace" font-size="20" font-weight="400" fill="#ff789f" text-anchor="start">$</text>
+<text x="63" y="237" font-family="monospace" font-size="20" font-weight="400" fill="#5de5ff" text-anchor="start">interests</text>
+<text x="63" y="267" font-family="monospace" font-size="21" font-weight="400" fill="#c3a3ff" text-anchor="start">Retrieval  /  Computer vision  /  LLMs</text>
+<text x="36" y="310" font-family="monospace" font-size="20" font-weight="400" fill="#ff789f" text-anchor="start">$</text>
+<text x="63" y="310" font-family="monospace" font-size="20" font-weight="400" fill="#5de5ff" text-anchor="start">status</text>
+<text x="63" y="340" font-family="monospace" font-size="21" font-weight="400" fill="#c6ff68" text-anchor="start">Open to remote AI and ML roles</text>
+<rect x="456" y="322" width="11" height="21" fill="#c6ff68"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.5s" repeatCount="indefinite"/></rect><g opacity=".9"><path d="M760 160 Q815 50 865 162 T1024 135" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 166 Q815 62 865 167 T1024 142" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 172 Q815 74 865 172 T1024 149" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 178 Q815 86 865 177 T1024 156" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 184 Q815 98 865 182 T1024 163" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 190 Q815 110 865 187 T1024 170" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 196 Q815 122 865 192 T1024 177" fill="none" stroke="#5de5ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 202 Q815 134 865 197 T1024 184" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 208 Q815 146 865 202 T1024 191" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 214 Q815 158 865 207 T1024 198" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 220 Q815 170 865 212 T1024 205" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 226 Q815 182 865 217 T1024 212" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 232 Q815 194 865 222 T1024 219" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 238 Q815 206 865 227 T1024 226" fill="none" stroke="#c3a3ff" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 244 Q815 218 865 232 T1024 233" fill="none" stroke="#ff789f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 250 Q815 230 865 237 T1024 240" fill="none" stroke="#ff789f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 256 Q815 242 865 242 T1024 247" fill="none" stroke="#ff789f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 262 Q815 254 865 247 T1024 254" fill="none" stroke="#ff789f" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M760 268 Q815 266 865 252 T1024 261" fill="none" stroke="#ff789f" stroke-width="1.4" stroke-linecap="round"/>
+</g><text x="893" y="308" font-family="monospace" font-size="16" font-weight="400" fill="#b0bdcb" text-anchor="middle">BELAGAVI  /  IN</text>
+</svg>

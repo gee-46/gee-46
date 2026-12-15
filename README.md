@@ -64,22 +64,41 @@ At **Samruddhi Organics**, I lead the tech team for **NutriPalm AI** as an AI/ML
 | Machine learning & vision | PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe |
 | APIs & data | Python · FastAPI · SQL · pandas · NumPy · Matplotlib |
 
-<details>
-<summary><strong>Hackathons and credentials</strong></summary>
+<sub><code>04 / RECOGNITION</code></sub>
 
-- **INNOVATEx 4.0** · 4th place among 100+ teams at Presidency University, Bengaluru
-- **BIT Techverse ’26** · Top 8 among 140+ teams at BIT Mangalore
-- **Skilstation Summerschool Hackathon** · Best Performance Recognition and a place in round two among the top 500 of 2,000+ teams
-- **Microsoft AI Skills Fest 2026** · Completed *Develop Your First Agent with Microsoft Foundry*
+## Hackathons & Credentials
 
-<p>
-  <img src="./ai-skills-fest-2026.png" width="85" alt="Microsoft AI Skills Fest 2026"/>
-  <img src="./badge.png" width="85" alt="Hack2Skill Build with AI Challenge"/>
-  <img src="./IMG_5751.png" width="85" alt="IBM AI and Data Science"/>
-  <img src="./IMG_5748.jpeg" width="85" alt="IBM skill badge"/>
-  <img src="./IMG_5749.jpeg" width="85" alt="IBM skill badge"/>
-</p>
-</details>
+<img src="./profile/awards.svg" width="100%" alt="INNOVATEx 4.0 at Presidency University, Bengaluru · 4th of 100+ teams. BIT Techverse ’26 at BIT Mangalore · Top 8 of 140+ teams. Skilstation Summerschool Hackathon · Best Performance Recognition, top 500 of 2,000+ teams, advanced to round two."/>
+
+### Credentials
+
+<table>
+  <tr>
+    <td width="20%" align="center" valign="top">
+      <img src="./ai-skills-fest-2026.png" width="105" alt="Microsoft AI Skills Fest 2026"/><br/>
+      <strong>Microsoft</strong><br/><sub>AI Skills Fest 2026</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <img src="./badge.png" width="105" alt="Hack2Skill Build with AI"/><br/>
+      <strong>Hack2Skill</strong><br/><sub>Build with AI</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <img src="./IMG_5751.png" width="105" alt="IBM Python for Data Science and AI"/><br/>
+      <strong>IBM</strong><br/><sub>Python for Data Science and AI</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <img src="./IMG_5748.jpeg" width="105" alt="IBM Tools for Data Science V2"/><br/>
+      <strong>IBM</strong><br/><sub>Tools for Data Science V2</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <img src="./IMG_5749.jpeg" width="105" alt="IBM Data Science Methodology"/><br/>
+      <strong>IBM</strong><br/><sub>Data Science Methodology</sub>
+    </td>
+  </tr>
+</table>
+
+At Microsoft AI Skills Fest 2026, I completed *Develop Your First Agent with Microsoft Foundry*.
+
 
 <details>
 <summary><strong>GitHub activity and languages</strong></summary>
@@ -90,7 +109,7 @@ At **Samruddhi Organics**, I lead the tech team for **NutriPalm AI** as an AI/ML
 </p>
 </details>
 
-<sub><code>04 / FIELD NOTES</code></sub>
+<sub><code>05 / FIELD NOTES</code></sub>
 
 ## Writing
 
@@ -101,4 +120,14 @@ At **Samruddhi Organics**, I lead the tech team for **NutriPalm AI** as an AI/ML
   <img width="100%" alt="Animation of my GitHub contribution history" src="https://raw.githubusercontent.com/gee-46/gee-46/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-<p align="center"><strong>Working on retrieval or computer vision?</strong> &nbsp; <a href="https://www.linkedin.com/in/gautam-n-chipkar-348b092a5/">Let's talk on LinkedIn ↗</a></p>
+<img src="./profile/console.svg" width="100%" alt="Gautam N Chipkar, AI engineer in Belagavi, India. Building AI tools for precision agriculture. Interested in retrieval, computer vision and LLMs. Open to remote AI and ML roles."/>
+
+<img src="./profile/connect.svg" width="100%" alt="Let’s build something together. AI engineering, ML research and open source."/>
+
+<p align="center">
+  <a href="https://github.com/gee-46"><img src="./profile/github.svg" width="32%" alt="GitHub @gee-46"/></a>
+  <a href="https://www.linkedin.com/in/gautam-n-chipkar-348b092a5/"><img src="./profile/linkedin.svg" width="32%" alt="Connect on LinkedIn"/></a>
+  <a href="https://gautamnc-portfolio.vercel.app/"><img src="./profile/portfolio.svg" width="32%" alt="Visit my portfolio"/></a>
+</p>
+
+<img src="./profile/signoff.svg" width="100%" alt="From farm data to disaster photos, I build AI for the field."/>
