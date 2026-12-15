@@ -78,9 +78,9 @@ I don't just use frameworks — I build under them to understand every layer. Cu
 
 ## 🔀 Merged Open Source Contributions
 
-### 🤗 [Hugging Face Hub](https://github.com/huggingface/huggingface_hub) · [Merged PR #5597](https://github.com/huggingface/huggingface_hub/pull/5597)
-
-Clarified how Python’s `HfApi.upload_folder()` applies `.gitignore` rules when uploading files to the repository root or a subfolder.
+| Project | Contribution | Merged PR |
+| :--- | :--- | :---: |
+| 🤗 [Hugging Face Hub](https://github.com/huggingface/huggingface_hub) | Clarified how the Python API’s `upload_folder()` applies `.gitignore` rules at the repository root and in subfolders. | [#5597](https://github.com/huggingface/huggingface_hub/pull/5597) |
 
 ---
 
