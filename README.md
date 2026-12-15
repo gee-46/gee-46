@@ -76,6 +76,35 @@ I don't just use frameworks — I build under them to understand every layer. Cu
 
 ---
 
+## 🔀 Merged Pull Requests · AI & Developer Tools
+
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">What I contributed</th>
+    <th>PR</th>
+  </tr>
+  <tr>
+    <td><strong>🤗 Hugging Face Hub</strong></td>
+    <td>Clarified which <code>.gitignore</code> rules apply when developers upload folders with the Python API, including uploads to subfolders.</td>
+    <td><a href="https://github.com/huggingface/huggingface_hub/pull/5597">#5597</a></td>
+  </tr>
+  <tr>
+    <td><strong>SmartAI CRM</strong></td>
+    <td>Built a workflow engine that pauses for approvals and resumes after a decision. Added support ticket routing and SLA tracking.</td>
+    <td><a href="https://github.com/AK-1612/SmartAI-CRM/pull/1">#1</a></td>
+  </tr>
+  <tr>
+    <td><strong>Sofzenix AI Call Automation</strong></td>
+    <td>Turned Excel lead data into personalized call scripts and built a dashboard to track simulated calls and export results.</td>
+    <td><a href="https://github.com/AK-1612/Sofzenix-AI-Call-Automation/pull/2">#2</a></td>
+  </tr>
+</table>
+
+[View all merged PRs in other repositories →](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Agee-46+-user%3Agee-46)
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
