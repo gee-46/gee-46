@@ -21,7 +21,7 @@ At **Samruddhi Organics**, I lead the tech team for **NutriPalm AI** as an AI/ML
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :---: |
-| 🐍 [CPython](https://github.com/python/cpython) | Fixed a `NameError` in the official `asyncio` TCP echo client example. | [#163757](https://github.com/python/cpython/pull/163757) |
+| 🐍 [Python](https://github.com/python/cpython) | Fixed a `NameError` in the official `asyncio` TCP echo client example. | [#163757](https://github.com/python/cpython/pull/163757) |
 | 🤗 [huggingface](https://github.com/huggingface/huggingface_hub) | Clarified which `.gitignore` rules the Python API applies when `upload_folder()` targets a repository root or a subfolder. | [#5597](https://github.com/huggingface/huggingface_hub/pull/5597) |
 
 <sub><code>02 / PROJECT GALLERY</code></sub>
