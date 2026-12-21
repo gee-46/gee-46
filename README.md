@@ -23,6 +23,7 @@ At **Samruddhi Organics**, I lead the tech team for **NutriPalm AI** as an AI/ML
 | :--- | :--- | :---: |
 | 🐍 [Python](https://github.com/python/cpython) | Fixed a `NameError` in the official `asyncio` TCP echo client example. | [#163757](https://github.com/python/cpython/pull/163757) |
 | 🤗 [huggingface](https://github.com/huggingface/huggingface_hub) | Clarified which `.gitignore` rules the Python API applies when `upload_folder()` targets a repository root or a subfolder. | [#5597](https://github.com/huggingface/huggingface_hub/pull/5597) · Shipped in [v2.8.0](https://github.com/huggingface/huggingface_hub/releases/tag/v2.8.0) |
+| 🦞 [OpenClaw](https://github.com/openclaw/agent-skills) | Added per-file UTF-8 error reporting and regression tests so validation continues after a malformed `SKILL.md`. | [#462](https://github.com/openclaw/agent-skills/pull/462) · Integrated from [#451](https://github.com/openclaw/agent-skills/pull/451) |
 
 <sub><code>02 / PROJECT GALLERY</code></sub>
 
